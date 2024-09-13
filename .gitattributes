@@ -1,0 +1,5 @@
+# Treat regression-test captures as binary
+*.pcap binary
+
+# Don't let copied NS-3 test fixtures skew language stats
+Assignment-2-NS3-AODV-Routing/code/raodv/test/** linguist-vendored

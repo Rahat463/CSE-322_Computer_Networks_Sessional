@@ -1,0 +1,28 @@
+# Build / IDE artifacts
+*.class
+.idea/
+.vscode/
+*.iml
+
+# NS-3 build output
+build/
+cmake-cache/
+*.o
+
+# Simulation / runtime output
+*.pcap
+!Assignment-2-NS3-AODV-Routing/code/raodv/test/*.pcap
+*.data
+*.csv
+*.xml
+*.tr
+*.routes
+*.flowmon
+
+# Server runtime artifacts (Assignment 1)
+log.txt
+uploaded/
+
+# OS noise
+.DS_Store
+Thumbs.db
