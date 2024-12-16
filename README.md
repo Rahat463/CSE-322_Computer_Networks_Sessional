@@ -43,6 +43,14 @@ CSE-322_Computer_Networks_Sessional/
   for build/run instructions.
 - The work was tested on **NS-3 (ns-3-dev)** and **Java (JDK 8+)** respectively.
 
+## Related Sessional Repositories
+
+Other BUET CSE sessional coursework:
+
+- [CSE 314 — Operating Systems](https://github.com/Rahat463/CSE-314_Operating_System_Sessional)
+- [CSE 318 — Artificial Intelligence](https://github.com/Rahat463/CSE-318_Artificial-Intelligence-Sessional)
+- [CSE 410 — Computer Graphics](https://github.com/Rahat463/CSE-410_Computer-Graphics-Sessional)
+
 ## Academic Integrity
 
 This code is published **after** the course concluded, for archival and
